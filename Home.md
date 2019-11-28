@@ -1,0 +1,1 @@
+See https://github.com/drinfernoo/plugin.program.openwizard/wiki
